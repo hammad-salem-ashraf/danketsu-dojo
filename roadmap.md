@@ -4,4 +4,7 @@
 - [x] Private profile-photo storage and policies
 - [x] Email/password and Google authentication, reset, and sign-out
 - [x] Responsive public entry and owner dashboard
-- [ ] Verify builds, responsive layouts, authentication boundaries, and security checks
+- [x] Verify builds, authentication boundaries, and security checks
+- [ ] Phase 2: people/families, leads/trials, programs & belts, classes/timetable, attendance
+- [ ] Phase 3: memberships & billing, gradings, events, staff
+- [ ] Phase 4: communications, inventory, documents, incidents, reports, audit

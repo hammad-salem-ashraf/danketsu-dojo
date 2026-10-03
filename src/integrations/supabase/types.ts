@@ -424,6 +424,10 @@ export type Database = {
         }
         Returns: boolean
       }
+      is_family_member: {
+        Args: { _family_id: string; _user_id: string }
+        Returns: boolean
+      }
       same_organization: {
         Args: { _organization_id: string; _user_id: string }
         Returns: boolean
